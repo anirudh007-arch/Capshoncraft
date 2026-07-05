@@ -1,0 +1,10 @@
+# CaptionCraft AI
+
+> AI-powered captions, hashtags and viral scoring for any image — across Instagram, LinkedIn, X and Facebook, in 5 languages.
+
+## Pages
+- [Home](/): Product overview, demo, features, pricing
+- [Sign in / Sign up](/auth): Authentication
+
+## Optional
+- [Pricing](/#pricing): Plans and billing tiers
