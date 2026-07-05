@@ -38,7 +38,7 @@ export default defineConfig(async ({ command, mode }) => {
     plugins.push(
       nitro({
         // Change this preset if you deploy elsewhere, e.g. "vercel", "netlify", "cloudflare-module".
-        preset: "node-server",
+        preset: "vercel",
       }),
     );
   }
